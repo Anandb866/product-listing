@@ -1,0 +1,28 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin: 3em;
+  gap: 1em;
+  width: 50vw;
+}
+.label {
+  padding-right: 1em;
+}
+.radio {
+  padding-left: 1em;
+  display: flex;
+  gap: 3em;
+}
+
+.required {
+  color: red;
+}
+
+.form-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}

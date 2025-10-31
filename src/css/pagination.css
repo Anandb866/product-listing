@@ -1,0 +1,26 @@
+.pages {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 0.4em;
+}
+
+.page {
+  height: 2em;
+  width: 2em;
+  background-color: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  cursor: pointer;
+}
+
+button[disabled] {
+  background-color: #91939a;
+}
+
+#active {
+  background-color: white;
+  color: black;
+}

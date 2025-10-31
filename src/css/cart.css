@@ -1,0 +1,15 @@
+.main-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.cart-info {
+  display: flex;
+  justify-content: space-between;
+}
+
+.cart-products {
+  display: flex;
+  flex-direction: column;
+  padding: 1em 0;
+}

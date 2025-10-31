@@ -1,0 +1,17 @@
+.error-page {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.notFoundTitle {
+  margin-bottom: 2em;
+  color: #2e5077;
+}
+
+.notFoundDesc {
+  width: 60%;
+  text-align: center;
+}
